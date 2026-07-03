@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+.caja{
+    background: rgba(18, 39, 158, 0.726);
+    color: rgb(213, 226, 255);
+    padding: 20px;
+    border:  3px solid rgb(3, 14, 65);
+    border-radius: 20px;
+}
+
+.cabezera {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.banner {
+    margin: 20px 5%;
+    width: 90%;
+}
+
+html {
+    font-family: "Roboto Condensed", sans-serif;
+    background: rgb(225, 230, 255);
+}
+
+h1{
+    font-size: 40px;
+    color: rgb(255, 255, 255);
+    text-shadow: 5px 5px rgb(36, 0, 136);
+}
+
+.cuerpo{
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.descripcion{
+    flex: 9;
+}
+
+.lateral{
+    text-align: center;
+    flex: 3;
+    font-size: 20px;
+}
+
+.pie{
+    text-align: center;
+    display: flex;
+    gap: 15px;
+}
